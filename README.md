@@ -1,16 +1,14 @@
 # Hi, I'm Ganesh Kumar Chavala 👋
 
-### B.Tech CSE (AI & ML) | Software Development | Backend Engineering | AI/ML
+### Java Full Stack Developer | AI/ML Engineer
 
-I'm a Computer Science student passionate about building practical software
-applications and intelligent systems.
+B.Tech CSE (AI & ML) student passionate about building scalable full-stack applications, intelligent systems, and practical AI-powered solutions.
 
-I enjoy developing backend services, full-stack applications, and AI-powered
-solutions that solve real-world problems.
+I enjoy working across two areas:
+- **Java Full Stack Development:** Building backend services, REST APIs, database-driven applications, and responsive web interfaces.
+- **AI/ML Engineering:** Developing machine learning models, computer vision applications, and AI-powered systems.
 
-I'm currently looking for internship opportunities where I can contribute
-to meaningful projects, strengthen my engineering skills, and learn from
-experienced developers.
+I'm actively seeking internship opportunities in Java Full Stack Development and AI/ML Engineering where I can contribute to real-world projects and grow as an engineer.
 
 ---
 
@@ -22,86 +20,107 @@ experienced developers.
 - JavaScript
 - SQL
 
-**Backend Development**
+**Java & Backend Development**
+- Java 21
 - Spring Boot
-- FastAPI
+- Spring Security
+- Spring Data JPA / Hibernate
 - REST APIs
+- FastAPI
 - PostgreSQL
+- MySQL
 
 **Frontend Development**
-- React
-- HTML
-- CSS
+- React.js
+- TypeScript
+- HTML5
+- CSS3
 - Tailwind CSS
 
 **AI & Machine Learning**
 - Machine Learning
+- Deep Learning
 - Computer Vision
 - TensorFlow
+- PyTorch
+- MobileNetV2
+- LangChain
+- LangGraph
 - LLM Integration
-- AI Agent Workflows
 
 **Tools & Platforms**
-- Git
-- GitHub
+- Git & GitHub
 - Docker
+- Maven
 - Linux
+- VS Code
+- Postman
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏥 MediCompare AI
-An AI-powered healthcare comparison platform for comparing hospitals,
-reviewing services and prices, and managing appointment bookings.
+### 🏥 MediCompare — AI-Powered Healthcare Platform
 
-**Tech Stack:** Java, Spring Boot, React, PostgreSQL
+A full-stack healthcare platform for hospital comparison, recommendations, and appointment booking.
+
+**Tech Stack:** Java, Spring Boot, Spring Security, React, PostgreSQL, Spring AI.
 
 [View Repository](https://github.com/ganeshkumarbuilds/medicompare-ai)
 
-### 🤖 VeriReview
-An agentic AI platform for reviewing, improving, and verifying software projects.
+### 🎓 CareerQuest — AI-Powered Career Learning Platform
 
-**Tech Stack:** Python, FastAPI, React, PostgreSQL, LangGraph, LangChain
+A gamified career learning platform featuring personalized roadmaps, progress tracking, AI-powered career assistance, quizzes, and job recommendations.
 
-[View Repository](https://github.com/ganeshkumarbuilds/verireview)
+**Tech Stack:** React, Node.js, Express.js, PostgreSQL, Sequelize, JWT, Groq API.
 
-### 🌲 Forest Fire Detector
-A computer-vision project for forest-fire detection using deep learning.
+[View Repository](https://github.com/ganeshkumarbuilds/careerquest-learning-platform)
 
-**Tech Stack:** Python, TensorFlow, MobileNetV2, Flask
+### 🌲 Forest Fire Detection System
+
+A computer vision application that detects forest fires using deep learning, with Grad-CAM explainability and a web-based monitoring interface.
+
+**Tech Stack:** Python, TensorFlow, MobileNetV2, FastAPI, React, TensorFlow Lite.
 
 [View Repository](https://github.com/ganeshkumarbuilds/forest-fire-detector)
 
 ### ⚙️ DevForge AI
-An AI-powered software engineering platform designed to generate,
-build, and test full-stack applications using AI agents.
+
+An AI-powered software engineering platform designed to assist with generating, building, and testing applications using AI agents.
 
 [View Repository](https://github.com/ganeshkumarbuilds/devforge-ai)
 
-### 💬 QuickGPT
-An AI-powered chatbot application integrating an LLM API
-with a web-based user interface.
+### 💬 QuickGPT — AI Chatbot
+
+A full-stack AI chatbot application with LLM integration, authentication, chat history, and image upload support.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB, OpenAI API.
 
 [View Repository](https://github.com/ganeshkumarbuilds/QuickGPT)
 
-### 📄 AI Resume Builder
-An AI-powered resume builder designed to assist with resume creation,
-job matching, and interview preparation.
+### 📄 ResumeAI — AI Resume Builder
+
+An AI-powered resume builder featuring resume creation, ATS analysis, job matching, cover letter generation, and interview preparation.
+
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Groq API.
 
 [View Repository](https://github.com/ganeshkumarbuilds/ai-resume-builder)
+
+### 🛒 E-Commerce Website
+
+A full-stack e-commerce application with product management, an admin panel, and secure authentication.
+
+**Tech Stack:** React, Node.js, Express.js, MySQL.
+
+[View Repository](https://github.com/ganeshkumarbuilds/ecommerce-website)
 
 ---
 
 ## 📈 Problem Solving
 
-- Solving Data Structures and Algorithms problems on LeetCode.
-- Improving algorithmic thinking and coding efficiency.
-- Continuously strengthening my programming fundamentals.
-- 
-- Solved 100+ problems on LeetCode.
-- Practicing Data Structures and Algorithms.
-- Strengthening algorithmic thinking and coding efficiency.
+- Solved 150+ problems on LeetCode.
+- Practicing Data Structures and Algorithms using Java.
+- Improving problem-solving skills, algorithmic thinking, and coding efficiency.
 
 [Visit My LeetCode Profile](https://leetcode.com/u/ZUjDlVDQ1Q/)
 
@@ -109,12 +128,12 @@ job matching, and interview preparation.
 
 ## 🎯 Current Goals
 
-- Strengthen Java and Spring Boot development.
-- Build reliable backend APIs and database-driven applications.
-- Improve my AI/ML engineering skills.
-- Learn software testing and CI/CD practices.
-- Contribute to real-world software projects.
-- Secure a software development or AI/ML internship.
+- Strengthen Java, Spring Boot, and full-stack development.
+- Build scalable backend services and secure REST APIs.
+- Develop practical machine learning and AI applications.
+- Improve DSA and problem-solving skills.
+- Learn software testing, system design, and CI/CD.
+- Contribute to real-world software engineering projects.
 
 ---
 
@@ -123,6 +142,6 @@ job matching, and interview preparation.
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ganeshchavala/)
 - **GitHub:** [ganeshkumarbuilds](https://github.com/ganeshkumarbuilds)
 - **Portfolio:** [Visit My Portfolio](https://portfolio-ten-pink-aenzzw7g2e.vercel.app/)
+- **LeetCode:** [View My Profile](https://leetcode.com/u/ZUjDlVDQ1Q/)
 
-I'm always interested in learning, building, and collaborating
-on meaningful software projects.
+I'm always interested in learning, building, and collaborating on meaningful software and AI projects.
